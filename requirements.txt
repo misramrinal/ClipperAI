@@ -1,0 +1,51 @@
+# Clipper - AI-Powered Video Clip Generation System
+# Requirements for Open Source Stack with Google Gemini
+
+# Core CLI Framework
+typer[all]==0.12.3
+rich==13.7.1
+
+# Video/Audio Processing (Open Source)
+ffmpeg-python==0.2.0
+av==12.0.0  # PyAV for advanced video manipulation
+
+# Local Speech Recognition (Open Source)
+faster-whisper==1.0.2  # Fast, local Whisper implementation (works with Python 3.11+)
+
+# Groq API (for AI agents)
+groq==1.2.0
+
+# Data Validation & Configuration
+pydantic==2.7.1
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+pyyaml==6.0.1
+
+# Local Database
+# SQLite is included with Python, no install needed
+
+# HTTP & Async Support
+httpx==0.27.0
+aiohttp==3.9.5
+
+# Utilities
+python-multipart==0.0.9
+backoff==2.2.1  # For retry logic in agents
+
+# Optional: GPU Acceleration for faster-whisper
+# Uncomment if you have an NVIDIA GPU with CUDA
+# torch==2.3.0
+# For CUDA 11.8:
+# --extra-index-url https://download.pytorch.org/whl/cu118
+# torch==2.3.0+cu118
+
+# Development Tools (Optional)
+# pytest==8.2.0
+# pytest-asyncio==0.23.6
+# black==24.4.2
+# ruff==0.4.3
+# mypy==1.10.0
+
+# Audio Analysis (Optional, for advanced features)
+# librosa==0.10.2
+# numpy==1.26.4
